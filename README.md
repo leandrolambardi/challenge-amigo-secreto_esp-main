@@ -1,9 +1,9 @@
-<em> # Amigo Secreto </em>
+<em> Amigo Secreto </em>
 
 Este proyecto es un pequeño desafío de programación orientado a practicar lógica de programación y manipulación del DOM con JavaScript. 
 Permite agregar nombres a una lista y luego sortear un “amigo secreto” de manera aleatoria.
 
-Funcionalidades
+<em>Funcionalidades</em>
 
 
 *Agregar nombres a la lista de participantes.
@@ -18,7 +18,7 @@ Funcionalidades
 
 *Posibilidad de enviar el input tanto con el botón como con la tecla Enter.
 
-*Tecnologías utilizadas
+<em>Tecnologías utilizadas</em>
 
 HTML: para la estructura de la página.
 
@@ -28,7 +28,7 @@ JavaScript: para la lógica de agregar nombres y sortear.
 
 
 
-Cómo usar
+<em>Cómo usar</em>
 
 Abrir index.html en un navegador web.
 
