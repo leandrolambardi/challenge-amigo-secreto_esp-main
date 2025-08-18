@@ -5,6 +5,7 @@ Permite agregar nombres a una lista y luego sortear un “amigo secreto” de ma
 
 Funcionalidades
 
+
 *Agregar nombres a la lista de participantes.
 
 *Validar que no se ingresen nombres vacíos.
@@ -24,6 +25,8 @@ HTML: para la estructura de la página.
 CSS: para el estilo básico.
 
 JavaScript: para la lógica de agregar nombres y sortear.
+
+
 
 Cómo usar
 
